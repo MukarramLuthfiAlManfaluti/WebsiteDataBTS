@@ -1,61 +1,288 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 📡 Website Manajemen Data BTS (Base Transceiver Station)
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="https://img.shields.io/badge/Laravel-11.x-red.svg" alt="Laravel Version">
+  <img src="https://img.shields.io/badge/PHP-8.2+-blue.svg" alt="PHP Version">
+  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License">
 </p>
 
-## About Laravel
+## 📋 Tentang Aplikasi
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Website Manajemen Data BTS adalah sistem informasi berbasis web yang dirancang untuk mengelola dan memantau data Base Transceiver Station (BTS) atau menara telekomunikasi. Aplikasi ini membantu operator telekomunikasi dalam melakukan inventarisasi, pemantauan, dan manajemen infrastruktur BTS secara efisien.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 🎯 Tujuan Aplikasi
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- Mengelola data inventaris BTS secara terpusat
+- Memudahkan pencarian dan filtering data BTS berdasarkan lokasi
+- Menyediakan informasi detail mengenai status operasional BTS
+- Menghasilkan laporan dan export data untuk keperluan analisis
+- Memantau distribusi BTS berdasarkan wilayah administratif
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## ✨ Fitur Utama
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+### 1. 🔐 Autentikasi & Manajemen User
+- Login dan Register dengan validasi
+- Manajemen sesi user
+- Logout & Remember Me
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 2. 📊 Manajemen Data BTS (CRUD)
+- **Create**: Menambah data BTS baru dengan validasi lengkap
+- **Read**: Melihat daftar dan detail BTS
+- **Update**: Memperbarui informasi BTS
+- **Delete**: Menghapus data BTS dengan konfirmasi
 
-## Laravel Sponsors
+### 3. 🗺️ Informasi Lokasi
+- Input koordinat GPS (Latitude & Longitude)
+- Pengelompokan berdasarkan Kecamatan dan Desa/Kelurahan
+- Validasi koordinat geografis
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### 4. 📈 Fitur Tambahan
+- **Export Data**: Export data BTS ke format Excel
+- **Filter & Search**: Pencarian berdasarkan Site ID, Nama, Lokasi
+- **Status Monitoring**: Pemantauan status BTS (Aktif/Tidak Aktif)
+- **Activity Log**: Pencatatan aktivitas perubahan data
 
-### Premium Partners
+### 5. 📱 User Interface
+- Responsive design (desktop & mobile friendly)
+- Interface yang intuitif dan mudah digunakan
+- Bootstrap 5 untuk tampilan modern
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+---
 
-## Contributing
+## 🛠️ Teknologi yang Digunakan
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### Backend
+- **Laravel 11.x** - PHP Framework
+- **PHP 8.2+** - Server-side scripting
+- **MySQL/SQLite** - Database management
 
-## Code of Conduct
+### Frontend
+- **Blade Template Engine** - Laravel templating
+- **Bootstrap 5** - CSS Framework
+- **JavaScript/jQuery** - Client-side scripting
+- **Livewire** - Dynamic UI components
+- **Vite** - Asset bundler
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Libraries & Packages
+- **Maatwebsite/Laravel-Excel** - Export data ke Excel
+- **DOMPDF** - Generate PDF reports
+- **Laravel Breeze** - Authentication scaffolding
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 📦 Instalasi
 
-## License
+### Prasyarat
+- PHP >= 8.2
+- Composer
+- Node.js & NPM
+- MySQL/MariaDB atau SQLite
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### Langkah-langkah Instalasi
+
+1. **Clone Repository**
+```bash
+git clone https://github.com/MukarramLuthfiAlManfaluti/WebsiteDataBTS.git
+cd WebsiteDataBTS
+```
+
+2. **Install Dependencies**
+```bash
+# Install PHP dependencies
+composer install
+
+# Install Node dependencies
+npm install
+```
+
+3. **Konfigurasi Environment**
+```bash
+# Copy file .env
+cp .env.example .env
+
+# Generate application key
+php artisan key:generate
+```
+
+4. **Konfigurasi Database**
+
+Edit file `.env` dan sesuaikan dengan konfigurasi database Anda:
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=website_bts
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+5. **Migrasi Database**
+```bash
+# Jalankan migrasi
+php artisan migrate
+
+# (Optional) Jalankan seeder untuk data dummy
+php artisan db:seed
+```
+
+6. **Build Assets**
+```bash
+# Development
+npm run dev
+
+# Production
+npm run build
+```
+
+7. **Jalankan Aplikasi**
+```bash
+php artisan serve
+```
+
+Aplikasi akan berjalan di `http://localhost:8000`
+
+---
+
+## 📂 Struktur Database
+
+### Tabel Utama
+
+#### 1. **users** - Data pengguna
+- id, name, email, password
+- created_at, updated_at
+
+#### 2. **transceivers** - Data BTS
+- id, site_id, no, site_name
+- pemilik_menara, alamat
+- kecamatan_id, administrative_region_id
+- latitude, longitude
+- status (Aktif/Tidak Aktif)
+- created_at, updated_at
+
+#### 3. **kecamatans** - Data Kecamatan
+- id, name, code
+- created_at, updated_at
+
+#### 4. **administrative_regions** - Data Desa/Kelurahan
+- id, name, type, kecamatan_id
+- created_at, updated_at
+
+#### 5. **activity_logs** - Log aktivitas
+- id, user_id, action, model_type, model_id
+- old_data, new_data
+- created_at, updated_at
+
+---
+
+## 🚀 Penggunaan
+
+### 1. Login ke Sistem
+- Akses halaman login di `/login`
+- Gunakan kredensial yang telah terdaftar
+- Atau register akun baru di `/register`
+
+### 2. Menambah Data BTS
+1. Klik menu "Tambah BTS" atau navigasi ke `/transceivers/create`
+2. Isi form dengan data lengkap:
+   - Site ID (unik, wajib)
+   - Pemilik Menara (wajib)
+   - Alamat (wajib)
+   - Kecamatan & Desa/Kelurahan
+   - Koordinat GPS
+   - Status operasional
+3. Klik "Simpan"
+
+### 3. Melihat Daftar BTS
+- Akses halaman `/transceivers`
+- Gunakan fitur search dan filter
+- Klik "Detail" untuk melihat informasi lengkap
+
+### 4. Edit Data BTS
+- Klik tombol "Edit" pada data yang ingin diubah
+- Update informasi yang diperlukan
+- Klik "Simpan Perubahan"
+
+### 5. Hapus Data BTS
+- Klik tombol "Hapus"
+- Konfirmasi penghapusan
+- Data akan terhapus dari sistem
+
+### 6. Export Data
+- Klik tombol "Export Excel" di halaman daftar BTS
+- File Excel akan otomatis terdownload
+
+---
+
+## 🔒 Keamanan
+
+Aplikasi ini dilengkapi dengan:
+- ✅ Authentication & Authorization
+- ✅ CSRF Protection
+- ✅ SQL Injection Prevention (Eloquent ORM)
+- ✅ XSS Protection
+- ✅ Password Hashing (Bcrypt)
+- ✅ Input Validation
+- ✅ Secure Session Management
+
+---
+
+## 🤝 Kontribusi
+
+Kontribusi sangat diterima! Jika Anda ingin berkontribusi:
+
+1. Fork repository ini
+2. Buat branch fitur (`git checkout -b feature/AmazingFeature`)
+3. Commit perubahan (`git commit -m 'Add some AmazingFeature'`)
+4. Push ke branch (`git push origin feature/AmazingFeature`)
+5. Buat Pull Request
+
+---
+
+## 📝 Changelog
+
+### Version 1.0.0 (2025-12-31)
+- ✅ Implementasi CRUD BTS lengkap
+- ✅ Autentikasi & manajemen user
+- ✅ Fitur export data ke Excel
+- ✅ Validasi data terintegrasi
+- ✅ Responsive UI dengan Bootstrap 5
+- ✅ Activity logging
+
+---
+
+## 📄 Lisensi
+
+Project ini dilisensikan under [MIT License](LICENSE).
+
+---
+
+## 👨‍💻 Developer
+
+**Mukarram Luthfi Al Manfaluti**
+
+- GitHub: [@MukarramLuthfiAlManfaluti](https://github.com/MukarramLuthfiAlManfaluti)
+- Email: mluthfi@gmail.com
+
+---
+
+## 🙏 Acknowledgments
+
+- [Laravel](https://laravel.com) - The PHP Framework for Web Artisans
+- [Bootstrap](https://getbootstrap.com) - CSS Framework
+- [Maatwebsite Excel](https://laravel-excel.com) - Excel library for Laravel
+- [DOMPDF](https://github.com/dompdf/dompdf) - PDF generation library
+
+---
+
+## 📞 Support
+
+Jika Anda mengalami masalah atau memiliki pertanyaan, silakan:
+- Buat [Issue](https://github.com/MukarramLuthfiAlManfaluti/WebsiteDataBTS/issues) di GitHub
+- Kirim email ke: mluthfi@gmail.com
+
+---
+
+<p align="center">Made with ❤️ by Mukarram Luthfi Al Manfaluti</p>
+<p align="center">© 2025 Website Manajemen Data BTS. All rights reserved.</p>
